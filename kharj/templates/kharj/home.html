@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>daftar-kharj</title>
+    </head>
+    <body>
+        <ul>
+            {% for i in expenses %}
+            <li>{{i.title}}-{{i.amount}}</li>
+            {%endfor%}
+        </ul>
+    </body>
+</html>
